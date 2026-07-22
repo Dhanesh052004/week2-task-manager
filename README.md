@@ -118,7 +118,7 @@ Add your screenshots here once the project is running:
 
 ## Author
 
-**Harsh Pratap Singh**
+**Dhanesh Raghav**
 
 ## License
 
